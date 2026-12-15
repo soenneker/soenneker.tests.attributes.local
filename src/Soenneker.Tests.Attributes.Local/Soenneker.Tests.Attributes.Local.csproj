@@ -43,7 +43,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="TUnit.Core" Version="1.94.0" />
-        <PackageReference Include="Soenneker.Utils.Environment" Version="11.0.839" />
+        <PackageReference Include="TUnit.Core" Version="1.94.1" />
+        <PackageReference Include="Soenneker.Utils.Environment" Version="11.0.840" />
     </ItemGroup>
 </Project>
